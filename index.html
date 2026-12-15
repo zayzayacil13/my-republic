@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promo MyRepublic Jakarta | Zainul Janariandana - Internet Fiber Ultra Cepat</title>
+    <meta name="description" content="Daftar pasang WiFi MyRepublic area Jakarta resmi bersama Zainul Janariandana. Internet 100% Fiber Optic Unlimited tanpa FUP, gratis biaya instalasi. Hubungi WA 0878-7540-7620.">
+    
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        myrep: {
+                            purple: '#662D91',
+                            dark: '#4C1D95',
+                            deep: '#2E1065',
+                            light: '#F3E8FF',
+                            magenta: '#EC4899',
+                            orange: '#F97316',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-myrep-purple selection:text-white">
+
+    <!-- Top Promo Announcement Bar -->
+    <div class="bg-gradient-to-r from-myrep-deep via-myrep-purple to-myrep-magenta text-white text-xs sm:text-sm py-2 px-4 text-center font-medium">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
+            <span class="bg-myrep-orange text-white text-[10px] sm:text-xs font-bold px-2 py-0.5 rounded-full uppercase tracking-wider animate-pulse">Promo Jakarta</span>
+            <span>Gratis Biaya Instalasi & Sewa Modem ONT! Daftar Resmi via <strong>Zainul Janariandana</strong></span>
+            <a href="https://wa.me/6287875407620?text=Halo%20Kak%20Zainul%20Janariandana,%20saya%20mau%20tanya%20promo%20pasang%20MyRepublic%20area%20Jakarta." target="_blank" rel="noopener" class="underline font-bold hover:text-amber-200 ml-1">Chat Sekarang &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <!-- Logo Brand -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-myrep-purple to-myrep-magenta flex items-center justify-center text-white font-display font-extrabold text-xl shadow-md group-hover:scale-105 transition-transform">
+                        M
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-display font-extrabold text-xl tracking-tight text-myrep-dark">MyRepublic</span>
+                            <span class="text-[10px] font-bold bg-purple-100 text-myrep-purple px-2 py-0.5 rounded-full">JAKARTA</span>
+                        </div>
+                        <p class="text-[11px] text-slate-500 font-medium">Sales Resmi: <span class="text-myrep-purple font-semibold">Zainul Janariandana</span></p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+                    <a href="#keunggulan" class="hover:text-myrep-purple transition-colors">Keunggulan</a>
+                    <a href="#paket" class="hover:text-myrep-purple transition-colors">Paket Internet</a>
+                    <a href="#cek-area" class="hover:text-myrep-purple transition-colors">Cek Area & Daftar</a>
+                    <a href="#faq" class="hover:text-myrep-purple transition-colors">FAQ</a>
+                </nav>
+
+                <!-- CTA Button & Mobile Menu Trigger -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/6287875407620?text=Halo%20Kak%20Zainul%20Janariandana,%20saya%20tertarik%20pasang%20WiFi%20MyRepublic%20di%20Jakarta." 
+                       target="_blank" rel="noopener"
+                       class="inline-flex items-center gap-2 bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-full shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-base sm:text-lg"></i>
+                        <span>Hubungi Zainul</span>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#keunggulan" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-purple-50 hover:text-myrep-purple">Keunggulan MyRepublic</a>
+            <a href="#paket" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-purple-50 hover:text-myrep-purple">Daftar Paket Internet</a>
+            <a href="#cek-area" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-purple-50 hover:text-myrep-purple">Cek Jangkauan Area</a>
+            <a href="#faq" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-purple-50 hover:text-myrep-purple">Pertanyaan Umum (FAQ)</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-myrep-deep via-myrep-dark to-myrep-purple text-white pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <!-- Decorative Background Shapes -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-myrep-magenta/20 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-myrep-orange/20 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 backdrop-blur-sm px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-amber-300 mb-6">
+                        <i class="fa-solid fa-bolt text-myrep-orange"></i>
+                        <span>100% Fiber Optic • Unlimited Tanpa FUP • Simetris 1:1</span>
+                    </div>
+                    
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] leading-tight tracking-tight mb-5">
+                        Internet Rumah Ultra Cepat & Stabil di <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-400 to-pink-400">Seluruh Jakarta</span>
+                    </h1>
+                    
+                    <p class="text-purple-100 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                        Nikmati streaming 4K tanpa buffering, gaming low-latency, dan WFH lancar jaya tanpa batasan kuota. Daftar sekarang dan dapatkan promo <strong>Gratis Biaya Instalasi</strong>!
+                    </p>
+
+                    <!-- Hero CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8">
+                        <a href="https://wa.me/6287875407620?text=Halo%20Kak%20Zainul%20Janariandana,%20saya%20ingin%20cek%20jaringan%20dan%20daftar%20MyRepublic%20area%20Jakarta." 
+                           target="_blank" rel="noopener"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-myrep-orange to-myrep-magenta hover:from-orange-600 hover:to-pink-600 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-xl shadow-orange-950/30 transition-all transform hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Daftar via WhatsApp</span>
+                        </a>
+                        <a href="#paket" 
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-base px-7 py-4 rounded-2xl transition-all">
+                            <span>Lihat Harga Paket</span>
+                            <i class="fa-solid fa-arrow-down text-sm"></i>
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-purple-200">
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-emerald-400"></i> Gratis Instalasi Rp 500rb</span>
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-emerald-400"></i> Gratis Sewa Modem ONT</span>
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-emerald-400"></i> Proses Cepat 1x24 Jam</span>
+                    </div>
+                </div>
+
+                <!-- Right Hero Card: Official Sales Representative Profile -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl border border-purple-100 relative">
+                        <div class="absolute -top-3.5 right-6 bg-gradient-to-r from-myrep-purple to-myrep-magenta text-white text-xs font-bold px-3.5 py-1 rounded-full shadow">
+                            Official Sales Executive
+                        </div>
+                        
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-br from-myrep-purple to-myrep-dark flex items-center justify-center text-white font-display font-extrabold text-2xl sm:text-3xl shadow-inner shrink-0">
+                                ZJ
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-myrep-purple">Sales Resmi MyRepublic Jakarta</span>
+                                <h2 class="font-display font-extrabold text-xl sm:text-2xl text-slate-900 leading-snug">Zainul Janariandana</h2>
+                                <div class="flex items-center gap-1.5 text-emerald-600 text-xs font-semibold mt-1">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                                    <span>Online • Siap Bantu Cek Area & Pemasangan</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-50 rounded-2xl p-4 mb-5 border border-slate-100 space-y-2.5 text-sm">
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-500">WhatsApp / Telp:</span>
+                                <a href="https://wa.me/6287875407620" target="_blank" rel="noopener" class="font-bold text-myrep-purple hover:underline">0878-7540-7620</a>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-500">Area Layanan:</span>
+                                <span class="font-semibold text-slate-800">DKI Jakarta & Sekitarnya</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-500">Layanan:</span>
+                                <span class="font-semibold text-slate-800">Cek FAT, Promo & Jadwal Teknisi</span>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/6287875407620?text=Halo%20Pak%20Zainul%20Janariandana,%20saya%20mau%20konsultasi%20paket%20WiFi%20MyRepublic%20untuk%20rumah/kantor%20di%20Jakarta." 
+                           target="_blank" rel="noopener"
+                           class="w-full flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 px-5 rounded-xl shadow-md transition-all">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Chat Zainul (0878-7540-7620)</span>
+                        </a>
+                        <p class="text-[11px] text-center text-slate-400 mt-3">
+                            *Pendaftaran resmi tanpa biaya survei. Pembayaran resmi hanya melalui Virtual Account MyRepublic setelah WiFi aktif.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Keunggulan MyRepublic -->
+    <section id="keunggulan" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-myrep-purple font-bold text-xs sm:text-sm uppercase tracking-wider">Mengapa Memilih Kami?</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-2 mb-4">Keunggulan Internet MyRepublic Jakarta</h2>
+                <p class="text-slate-600 text-sm sm:text-base">Dirancang khusus untuk kebutuhan digital keluarga modern, gamer profesional, hingga bisnis rumahan di Jakarta.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-slate-50 hover:bg-purple-50/60 border border-slate-200/80 hover:border-purple-200 rounded-2xl p-6 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-purple-100 text-myrep-purple flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">100% Full Fiber Optic</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Jaringan serat optik murni hingga ke dalam rumah (FTTH) menjamin koneksi super stabil di segala cuaca.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-slate-50 hover:bg-purple-50/60 border border-slate-200/80 hover:border-purple-200 rounded-2xl p-6 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-orange-100 text-myrep-orange flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-infinity"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Unlimited Tanpa FUP</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Bebas internetan sepuasnya tanpa batasan kuota harian/bulanan dan tanpa penurunan kecepatan (throttling).</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-slate-50 hover:bg-purple-50/60 border border-slate-200/80 hover:border-purple-200 rounded-2xl p-6 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-pink-100 text-myrep-magenta flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-arrow-right-arrow-left rotate-90"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Simetris Upload & Download 1:1</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Kecepatan upload sama cepatnya dengan download. Ideal untuk Zoom meeting, live streaming, & kirim file besar.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-slate-50 hover:bg-purple-50/60 border border-slate-200/80 hover:border-purple-200 rounded-2xl p-6 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Gratis Instalasi & ONT</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Hemat biaya pemasangan awal hingga Rp 500.000 serta gratis sewa perangkat modem WiFi selama berlangganan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Daftar Paket Internet -->
+    <section id="paket" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-myrep-purple font-bold text-xs sm:text-sm uppercase tracking-wider">Pilihan Paket Promo Jakarta</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-2 mb-4">Pilih Kecepatan Internet Sesuai Kebutuhan</h2>
+                <p class="text-slate-600 text-sm sm:text-base">Semua paket sudah termasuk <strong>Unlimited Tanpa FUP</strong>, <strong>Gratis Biaya Pemasangan</strong>, dan <strong>Gratis Sewa Modem</strong>.</p>
+            </div>
+
+            <!-- Category Tabs (Internet Only vs Internet + TV) -->
+            <div class="flex justify-center mb-12">
+                <div class="inline-flex bg-white p-1.5 rounded-2xl shadow-sm border border-slate-200">
+                    <button id="tab-internet" onclick="switchCategory('internet')" class="px-5 sm:px-7 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-myrep-purple text-white shadow">
+                        <i class="fa-solid fa-wifi mr-1.5"></i> Internet Only
+                    </button>
+                    <button id="tab-combo" onclick="switchCategory('combo')" class="px-5 sm:px-7 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-myrep-purple">
+                        <i class="fa-solid fa-tv mr-1.5"></i> Internet + TV Kabel
+                    </button>
+                </div>
+            </div>
+
+            <!-- Package Grid Container (Rendered via JS for clean dynamic switching) -->
+            <div id="package-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 items-stretch">
+                <!-- Cards injected by script -->
+            </div>
+
+            <div class="mt-10 text-center text-xs sm:text-sm text-slate-500">
+                *Harga promo belum termasuk PPN 11%. Syarat & ketentuan berlaku sesuai titik lokasi pemasangan di Jakarta.
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Form Interaktif Cek Jangkauan Area & Pendaftaran Cepat -->
+    <section id="cek-area" class="py-16 sm:py-24 bg-white border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-myrep-deep via-myrep-dark to-myrep-purple rounded-3xl overflow-hidden shadow-2xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    
+                    <!-- Left Info Column -->
+                    <div class="lg:col-span-5 p-8 sm:p-10 lg:p-12 text-white flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block bg-white/15 text-amber-300 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
+                                Cek Jaringan & Daftar Online
+                            </span>
+                            <h2 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight mb-4">
+                                Cek Jangkauan MyRepublic di Alamat Anda
+                            </h2>
+                            <p class="text-purple-100 text-sm sm:text-base leading-relaxed mb-8">
+                                Isi formulir di samping untuk mengecek ketersediaan tiang/port Fiber Optic MyRepublic di lokasi Anda. Data Anda akan langsung terhubung ke WhatsApp <strong>Zainul Janariandana</strong>.
+                            </p>
+
+                            <div class="space-y-4 text-sm">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-7 h-7 rounded-full bg-myrep-orange text-white font-bold flex items-center justify-center shrink-0 text-xs mt-0.5">1</div>
+                                    <div>
+                                        <p class="font-bold">Isi Data & Alamat Lengkap</p>
+                                        <p class="text-purple-200 text-xs">Cantumkan nama jalan, nomor rumah, RT/RW, kelurahan & kecamatan di Jakarta.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <div class="w-7 h-7 rounded-full bg-myrep-orange text-white font-bold flex items-center justify-center shrink-0 text-xs mt-0.5">2</div>
+                                    <div>
+                                        <p class="font-bold">Pengecekan Titik FAT oleh Zainul</p>
+                                        <p class="text-purple-200 text-xs">Zainul akan mengecek jaringan terdekat dalam hitungan menit.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <div class="w-7 h-7 rounded-full bg-myrep-orange text-white font-bold flex items-center justify-center shrink-0 text-xs mt-0.5">3</div>
+                                    <div>
+                                        <p class="font-bold">Jadwal Teknisi & WiFi Aktif</p>
+                                        <p class="text-purple-200 text-xs">Pemasangan rapi, cepat, dan gratis biaya instalasi.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-10 pt-6 border-t border-white/15 flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-full bg-white/15 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-headset text-amber-300"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-purple-200">Kontak Langsung Sales Jakarta:</p>
+                                <p class="font-bold text-sm">Zainul Janariandana (0878-7540-7620)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Form Column -->
+                    <div class="lg:col-span-7 bg-white p-8 sm:p-10 lg:p-12">
+                        <h3 class="font-display font-bold text-xl sm:text-2xl text-slate-900 mb-2">Formulir Cek Area & Pendaftaran</h3>
+                        <p class="text-sm text-slate-500 mb-6">Lengkapi data di bawah ini untuk terhubung langsung ke WhatsApp resmi kami.</p>
+
+                        <form id="registration-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="nama" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Nama Lengkap *</label>
+                                    <input type="text" id="nama" required placeholder="Contoh: Budi Santoso"
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-myrep-purple focus:ring-2 focus:ring-purple-200 outline-none text-sm transition-all">
+                                </div>
+                                <div>
+                                    <label for="nohp" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Nomor WhatsApp / HP *</label>
+                                    <input type="tel" id="nohp" required placeholder="Contoh: 081234567890"
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-myrep-purple focus:ring-2 focus:ring-purple-200 outline-none text-sm transition-all">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="wilayah" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Wilayah Jakarta *</label>
+                                    <select id="wilayah" required
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-myrep-purple focus:ring-2 focus:ring-purple-200 outline-none text-sm bg-white transition-all">
+                                        <option value="">-- Pilih Wilayah --</option>
+                                        <option value="Jakarta Selatan">Jakarta Selatan</option>
+                                        <option value="Jakarta Timur">Jakarta Timur</option>
+                                        <option value="Jakarta Barat">Jakarta Barat</option>
+                                        <option value="Jakarta Utara">Jakarta Utara</option>
+                                        <option value="Jakarta Pusat">Jakarta Pusat</option>
+                                        <option value="Bodetabek (Sekitar Jakarta)">Bodetabek (Sekitar Jakarta)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="paket-pilihan" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Pilihan Paket *</label>
+                                    <select id="paket-pilihan" required
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-myrep-purple focus:ring-2 focus:ring-purple-200 outline-none text-sm bg-white transition-all">
+                                        <option value="Value 30 Mbps (Internet Only)">Value 30 Mbps (Internet Only)</option>
+                                        <option value="Fast 50 Mbps (Internet Only)">Fast 50 Mbps (Internet Only)</option>
+                                        <option value="Nova 100 Mbps - Best Seller (Internet Only)" selected>Nova 100 Mbps - Best Seller (Internet Only)</option>
+                                        <option value="MyGamer 250 Mbps (Internet Only)">MyGamer 250 Mbps (Internet Only)</option>
+                                        <option value="Prime 500 Mbps (Internet Only)">Prime 500 Mbps (Internet Only)</option>
+                                        <option value="Value 30 Mbps + TV Kabel">Value 30 Mbps + TV Kabel</option>
+                                        <option value="Fast 50 Mbps + TV Kabel">Fast 50 Mbps + TV Kabel</option>
+                                        <option value="Nova 100 Mbps + TV Kabel">Nova 100 Mbps + TV Kabel</option>
+                                        <option value="MyGamer 250 Mbps + TV Kabel">MyGamer 250 Mbps + TV Kabel</option>
+                                        <option value="Prime 500 Mbps + TV Kabel">Prime 500 Mbps + TV Kabel</option>
+                                        <option value="Belum Yakin / Tanya Zainul Dulu">Belum Yakin / Tanya Zainul Dulu</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="alamat" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Alamat Lengkap Pemasangan (Jalan, No Rumah, Kelurahan, Kecamatan) *</label>
+                                <textarea id="alamat" rows="3" required placeholder="Contoh: Jl. Tebet Timur Dalam II No. 15, Kel. Tebet Timur, Kec. Tebet, Jakarta Selatan"
+                                          class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-myrep-purple focus:ring-2 focus:ring-purple-200 outline-none text-sm transition-all"></textarea>
+                            </div>
+
+                            <button type="submit" 
+                                    class="w-full flex items-center justify-center gap-2.5 bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white font-bold text-base py-4 px-6 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Kirim & Cek Area via WhatsApp Zainul</span>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section FAQ -->
+    <section id="faq" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200/70">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-myrep-purple font-bold text-xs sm:text-sm uppercase tracking-wider">Pertanyaan Umum</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-2">FAQ Pemasangan MyRepublic Jakarta</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <details class="group bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm" open>
+                    <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
+                        <span>Apakah benar tidak ada FUP (Fair Usage Policy)?</span>
+                        <span class="text-myrep-purple transition-transform group-open:rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                        Benar! Seluruh paket internet MyRepublic 100% Unlimited tanpa FUP. Kecepatan internet Anda tidak akan diturunkan meskipun pemakaian data sangat besar setiap bulannya.
+                    </p>
+                </details>
+
+                <!-- FAQ Item 2 -->
+                <details class="group bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+                    <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
+                        <span>Berapa biaya pemasangan awal dan kapan pembayarannya?</span>
+                        <span class="text-myrep-purple transition-transform group-open:rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                        Saat ini tersedia promo <strong>Gratis Biaya Instalasi</strong> (senilai Rp 500.000) untuk area Jakarta. Anda tidak perlu membayar uang tunai ke teknisi maupun sales. Tagihan resmi pertama dikirimkan ke email/WhatsApp setelah internet aktif dan dibayarkan langsung ke Virtual Account resmi MyRepublic.
+                    </p>
+                </details>
+
+                <!-- FAQ Item 3 -->
+                <details class="group bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+                    <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
+                        <span>Berapa lama proses pemasangan setelah mendaftar?</span>
+                        <span class="text-myrep-purple transition-transform group-open:rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                        Setelah alamat Anda terkonfirmasi tercover jaringan Fiber Optic MyRepublic oleh Zainul Janariandana dan data registrasi lengkap, teknisi biasanya datang melakukan instalasi dalam waktu 1 hingga 2 hari kerja (bisa di hari yang sama jika slot tersedia).
+                    </p>
+                </details>
+
+                <!-- FAQ Item 4 -->
+                <details class="group bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+                    <summary class="flex justify-between items-center font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
+                        <span>Apa saja syarat dokumen untuk mendaftar MyRepublic?</span>
+                        <span class="text-myrep-purple transition-transform group-open:rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                        Syaratnya sangat mudah: hanya foto KTP pemohon, alamat email aktif, nomor HP/WhatsApp aktif, dan share location (titik koordinat) rumah/kantor Anda untuk validasi jaringan.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-myrep-deep text-purple-100 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Brand & Sales Info -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-2.5 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-myrep-purple to-myrep-magenta flex items-center justify-center text-white font-display font-extrabold text-xl">
+                            M
+                        </div>
+                        <span class="font-display font-extrabold text-2xl text-white">MyRepublic Jakarta</span>
+                    </div>
+                    <p class="text-sm text-purple-200 leading-relaxed max-w-md mb-6">
+                        Layanan pendaftaran resmi internet fiber ultra cepat & TV kabel MyRepublic untuk wilayah DKI Jakarta. Dapatkan layanan konsultasi gratis, pengecekan jaringan cepat, dan promo instalasi terbaik.
+                    </p>
+                    <div class="bg-white/10 border border-white/15 rounded-2xl p-4 max-w-md">
+                        <p class="text-xs text-amber-300 font-bold uppercase tracking-wider">Sales Representative Resmi</p>
+                        <p class="font-display font-bold text-lg text-white mt-0.5">Zainul Janariandana</p>
+                        <a href="https://wa.me/6287875407620" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm text-emerald-300 hover:text-emerald-200 font-semibold mt-1">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>0878-7540-7620 (Klik untuk Chat WA)</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Cakupan Area Jakarta -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Cakupan Area Jakarta</h4>
+                    <ul class="space-y-2.5 text-sm text-purple-200">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-myrep-orange text-xs"></i> Jakarta Selatan</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-myrep-orange text-xs"></i> Jakarta Timur</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-myrep-orange text-xs"></i> Jakarta Barat</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-myrep-orange text-xs"></i> Jakarta Utara</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-myrep-orange text-xs"></i> Jakarta Pusat</li>
+                    </ul>
+                </div>
+
+                <!-- Navigasi Cepat -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Tautan Cepat</h4>
+                    <ul class="space-y-2.5 text-sm text-purple-200">
+                        <li><a href="#keunggulan" class="hover:text-white transition-colors">Keunggulan Internet</a></li>
+                        <li><a href="#paket" class="hover:text-white transition-colors">Daftar Paket & Harga</a></li>
+                        <li><a href="#cek-area" class="hover:text-white transition-colors">Cek Jangkauan Area</a></li>
+                        <li><a href="#faq" class="hover:text-white transition-colors">Pertanyaan Umum (FAQ)</a></li>
+                        <li>
+                            <a href="https://wa.me/6287875407620?text=Halo%20Kak%20Zainul%20Janariandana,%20saya%20mau%20daftar%20MyRepublic%20Jakarta." target="_blank" rel="noopener" class="text-amber-300 hover:underline font-semibold">
+                                Hubungi Zainul Janariandana &rarr;
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-purple-300">
+                <p>&copy; 2026 MyRepublic Jakarta — Marketing Partner Resmi: <strong>Zainul Janariandana</strong>.</p>
+                <p>WhatsApp Resmi: <a href="https://wa.me/6287875407620" target="_blank" rel="noopener" class="underline hover:text-white">https://wa.me/6287875407620</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Bottom Right) -->
+    <a href="https://wa.me/6287875407620?text=Halo%20Kak%20Zainul%20Janariandana,%20saya%20tertarik%20pasang%20WiFi%20MyRepublic%20area%20Jakarta." 
+       target="_blank" rel="noopener"
+       aria-label="Chat WhatsApp Zainul Janariandana"
+       class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-green-500 hover:bg-green-600 text-white px-4 py-3.5 rounded-full shadow-2xl shadow-green-900/40 transition-all transform hover:scale-105 group">
+        <i class="fa-brands fa-whatsapp text-2xl sm:text-3xl"></i>
+        <div class="hidden sm:block text-left pr-1">
+            <span class="block text-[10px] font-medium leading-none opacity-90">Tanya Promo & Cek Area</span>
+            <span class="block text-xs font-extrabold leading-tight mt-0.5">Chat Zainul</span>
+        </div>
+    </a>
+
+    <!-- JavaScript Logic for Dynamic Packages, Mobile Menu, & WhatsApp Form Submission -->
+    <script>
+        const WA_BASE_URL = "https://wa.me/6287875407620";
+
+        // Data Paket Internet Only & Internet + TV
+        const packagesData = {
+            internet: [
+                {
+                    name: "Value 30 Mbps",
+                    speed: "30",
+                    price: "235.000",
+                    oldPrice: "309.000",
+                    badge: "Hemat Keluarga",
+                    popular: false,
+                    idealFor: "Ideal untuk 1 - 4 perangkat (Browsing, Sosmed, Streaming HD)",
+                    features: [
+                        "Download & Upload Simetris 30 Mbps",
+                        "100% Fiber Optic Unlimited Tanpa FUP",
+                        "Gratis Biaya Instalasi (Hemat Rp 500rb)",
+                        "Gratis Sewa Modem ONT WiFi"
+                    ]
+                },
+                {
+                    name: "Fast 50 Mbps",
+                    speed: "50",
+                    price: "250.000",
+                    oldPrice: "339.000",
+                    badge: "Favorit WFH",
+                    popular: false,
+                    idealFor: "Ideal untuk 1 - 7 perangkat (WFH, Zoom Meeting, Streaming 4K)",
+                    features: [
+                        "Download & Upload Simetris 50 Mbps",
+                        "100% Fiber Optic Unlimited Tanpa FUP",
+                        "Gratis Biaya Instalasi (Hemat Rp 500rb)",
+                        "Gratis Sewa Modem ONT WiFi"
+                    ]
+                },
+                {
+                    name: "Nova 100 Mbps",
+                    speed: "100",
+                    price: "300.000",
+                    oldPrice: "419.000",
+                    badge: "PALING LARIS / BEST SELLER",
+                    popular: true,
+                    idealFor: "Ideal untuk 1 - 12 perangkat (Keluarga Aktif, Smart TV 4K, Gaming)",
+                    features: [
+                        "Download & Upload Simetris 100 Mbps",
+                        "100% Fiber Optic Unlimited Tanpa FUP",
+                        "Prioritas Jaringan Stabil & Low Latency",
+                        "Gratis Biaya Instalasi & Sewa Modem ONT"
+                    ]
+                },
+                {
+                    name: "MyGamer 250 Mbps",
+                    speed: "250",
+                    price: "400.000",
+                    oldPrice: "549.000",
+                    badge: "Pro Gamer & Streamer",
+                    popular: false,
+                    idealFor: "Ideal untuk 1 - 20 perangkat (Esports, Live Streaming, Konten Kreator)",
+                    features: [
+                        "Download & Upload Simetris 250 Mbps",
+                        "Custom Routing ke Server Game Internasional",
+                        "100% Fiber Optic Unlimited Tanpa FUP",
+                        "Gratis Biaya Instalasi & Modem Dual Band"
+                    ]
+                },
+                {
+                    name: "Prime 500 Mbps",
+                    speed: "500",
+                    price: "500.000",
+                    oldPrice: "699.000",
+                    badge: "Ultra Speed Sultan",
+                    popular: false,
+                    idealFor: "Ideal untuk Rumah Besar, Smart Home Penuh, & Kantor Kecil",
+                    features: [
+                        "Download & Upload Simetris 500 Mbps",
+                        "Performa Maksimal Tanpa Hambatan",
+                        "100% Fiber Optic Unlimited Tanpa FUP",
+                        "Gratis Biaya Instalasi & Modem WiFi 6"
+                    ]
+                }
+            ],
+            combo: [
+                {
+                    name: "Value 30 Mbps + TV",
+                    speed: "30",
+                    price: "310.000",
+                    oldPrice: "399.000",
+                    badge: "Combo Hemat",
+                    popular: false,
+                    idealFor: "Internet 30 Mbps + 60+ Channel TV Pilihan & STB Android",
+                    features: [
+                        "Internet Simetris 30 Mbps Unlimited",
+                        "Gratis Set Top Box (STB) Android TV",
+                        "60+ Channel Lokal & Internasional",
+                        "Gratis Biaya Instalasi & Sewa Perangkat"
+                    ]
+                },
+                {
+                    name: "Fast 50 Mbps + TV",
+                    speed: "50",
+                    price: "335.000",
+                    oldPrice: "429.000",
+                    badge: "Combo Keluarga",
+                    popular: false,
+                    idealFor: "Internet 50 Mbps + Hiburan Lengkap Keluarga di Layar TV",
+                    features: [
+                        "Internet Simetris 50 Mbps Unlimited",
+                        "Gratis Set Top Box (STB) Android TV",
+                        "65+ Channel Hiburan, Anak & Berita",
+                        "Gratis Biaya Instalasi & Sewa Perangkat"
+                    ]
+                },
+                {
+                    name: "Nova 100 Mbps + TV",
+                    speed: "100",
+                    price: "385.000",
+                    oldPrice: "499.000",
+                    badge: "COMBO BEST SELLER",
+                    popular: true,
+                    idealFor: "Internet Super Cepat 100 Mbps + Tayangan TV Kabel Premium",
+                    features: [
+                        "Internet Simetris 100 Mbps Unlimited",
+                        "Gratis Set Top Box (STB) Android 4K",
+                        "70+ Channel TV Premium & Olahraga",
+                        "Gratis Biaya Instalasi & Sewa Perangkat"
+                    ]
+                },
+                {
+                    name: "MyGamer 250 Mbps + TV",
+                    speed: "250",
+                    price: "485.000",
+                    oldPrice: "629.000",
+                    badge: "Gaming + Entertainment",
+                    popular: false,
+                    idealFor: "Koneksi Gaming 250 Mbps + Hiburan TV Lengkap",
+                    features: [
+                        "Internet Gaming 250 Mbps Unlimited",
+                        "Custom Routing Low Ping + STB Android TV",
+                        "70+ Channel TV Lengkap",
+                        "Gratis Biaya Instalasi & Modem Dual Band"
+                    ]
+                },
+                {
+                    name: "Prime 500 Mbps + TV",
+                    speed: "500",
+                    price: "585.000",
+                    oldPrice: "779.000",
+                    badge: "Ultimate Combo",
+                    popular: false,
+                    idealFor: "Kecepatan Tertinggi 500 Mbps + Paket TV Terlengkap",
+                    features: [
+                        "Internet Ultra Cepat 500 Mbps Unlimited",
+                        "Gratis Set Top Box (STB) Android 4K",
+                        "75+ Channel TV Terlengkap",
+                        "Gratis Biaya Instalasi & Modem WiFi 6"
+                    ]
+                }
+            ]
+        };
+
+        // Render Package Cards
+        function renderPackages(category) {
+            const grid = document.getElementById('package-grid');
+            const list = packagesData[category];
+
+            grid.innerHTML = list.map(pkg => {
+                const waText = encodeURIComponent(
+                    `Halo Kak Zainul Janariandana, saya ingin mendaftar pasang MyRepublic Jakarta.\n\n` +
+                    `• Paket Pilihan: *${pkg.name}*\n` +
+                    `• Harga Promo: Rp ${pkg.price}/bulan\n\n` +
+                    `Mohon bantu cek ketersediaan jaringan di alamat saya ya Kak. Terima kasih!`
+                );
+                const waLink = `${WA_BASE_URL}?text=${waText}`;
+
+                const cardStyle = pkg.popular 
+                    ? "bg-white rounded-3xl p-7 shadow-xl border-2 border-myrep-purple relative flex flex-col justify-between transform lg:-translate-y-2"
+                    : "bg-white rounded-3xl p-7 shadow-md hover:shadow-xl border border-slate-200/90 transition-all flex flex-col justify-between";
+
+                const badgeStyle = pkg.popular
+                    ? "bg-gradient-to-r from-myrep-orange to-myrep-magenta text-white"
+                    : "bg-purple-100 text-myrep-purple";
+
+                const btnStyle = pkg.popular
+                    ? "bg-gradient-to-r from-myrep-purple to-myrep-magenta hover:from-myrep-dark hover:to-pink-600 text-white shadow-lg shadow-purple-200"
+                    : "bg-myrep-purple hover:bg-myrep-dark text-white shadow-md";
+
+                return `
+                    <div class="${cardStyle}">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider ${badgeStyle}">
+                                    ${pkg.badge}
+                                </span>
+                                <span class="text-xs font-semibold text-slate-400">Up to</span>
+                            </div>
+
+                            <div class="flex items-baseline gap-1.5 mb-1">
+                                <span class="font-display font-extrabold text-4xl sm:text-5xl text-slate-900">${pkg.speed}</span>
+                                <span class="font-display font-bold text-lg text-myrep-purple">Mbps</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-slate-800 mb-3">${pkg.name}</h3>
+
+                            <div class="bg-slate-50 rounded-2xl p-4 mb-5 border border-slate-100">
+                                <span class="text-xs text-slate-400 line-through block">Normal Rp ${pkg.oldPrice}/bln</span>
+                                <div class="flex items-baseline gap-1 mt-0.5">
+                                    <span class="text-sm font-bold text-myrep-orange">Rp</span>
+                                    <span class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">${pkg.price}</span>
+                                    <span class="text-xs font-medium text-slate-500">/bulan</span>
+                                </div>
+                            </div>
+
+                            <p class="text-xs text-slate-500 mb-5 leading-relaxed">${pkg.idealFor}</p>
+
+                            <ul class="space-y-3 text-sm text-slate-700 mb-7">
+                                ${pkg.features.map(feat => `
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-emerald-500 mt-1 shrink-0"></i>
+                                        <span>${feat}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+
+                        <div>
+                            <a href="${waLink}" target="_blank" rel="noopener"
+                               class="w-full flex items-center justify-center gap-2 font-bold text-sm py-3.5 px-5 rounded-xl transition-all ${btnStyle}">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Pilih Paket Ini</span>
+                            </a>
+                            <p class="text-[11px] text-center text-slate-400 mt-2.5">Daftar via Zainul Janariandana</p>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Switch Tabs
+        function switchCategory(category) {
+            const tabInternet = document.getElementById('tab-internet');
+            const tabCombo = document.getElementById('tab-combo');
+
+            if (category === 'internet') {
+                tabInternet.className = "px-5 sm:px-7 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-myrep-purple text-white shadow";
+                tabCombo.className = "px-5 sm:px-7 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-myrep-purple";
+            } else {
+                tabCombo.className = "px-5 sm:px-7 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-myrep-purple text-white shadow";
+                tabInternet.className = "px-5 sm:px-7 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-myrep-purple";
+            }
+
+            renderPackages(category);
+        }
+
+        // Mobile Navigation Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Handle Registration / Area Check Form Submit -> Redirect to Zainul's WhatsApp
+        document.getElementById('registration-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const nama = document.getElementById('nama').value.trim();
+            const nohp = document.getElementById('nohp').value.trim();
+            const wilayah = document.getElementById('wilayah').value;
+            const paket = document.getElementById('paket-pilihan').value;
+            const alamat = document.getElementById('alamat').value.trim();
+
+            const message = 
+                `Halo Kak *Zainul Janariandana*, saya ingin cek jangkauan area & daftar pasang WiFi *MyRepublic Jakarta*:\n\n` +
+                `• *Nama:* ${nama}\n` +
+                `• *No. HP/WA:* ${nohp}\n` +
+                `• *Wilayah:* ${wilayah}\n` +
+                `• *Paket Pilihan:* ${paket}\n` +
+                `• *Alamat Lengkap:* ${alamat}\n\n` +
+                `Mohon dibantu pengecekan jaringannya ya Kak. Terima kasih!`;
+
+            const whatsappUrl = `${WA_BASE_URL}?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank', 'noopener');
+        });
+
+        // Initialize Default Packages on Load
+        document.addEventListener('DOMContentLoaded', () => {
+            renderPackages('internet');
+        });
+    </script>
+</body>
+</html>
