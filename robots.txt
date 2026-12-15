@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://myrepublic.zainuljanariandana.com/sitemap.xml
